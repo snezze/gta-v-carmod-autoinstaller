@@ -1,0 +1,30 @@
+## Build output
+bin/
+obj/
+dist/
+*.user
+*.suo
+
+## Tool/runtime leftovers
+.vs/
+.idea/
+*.pdb
+*.log
+
+
+## Local test fixtures
+.scratch/
+
+bin/
+obj/
+*.rpf
+*.zip
+*.rar
+*.7z
+
+bin/
+obj/
+*.rpf
+*.zip
+*.rar
+*.7z
