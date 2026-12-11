@@ -1,6 +1,6 @@
 # GTA V Add-On Installer
 
-A small console installer for **GTA V Legacy** add-on vehicle packs. Drop a `.zip`, `.rar`, `.7z` or a bare `dlc.rpf` onto the executable and the car shows up in **Add-On Vehicle Spawner** in game — no OpenIV, no manual `dlclist.xml` editing, no GUI.
+A small console installer for **GTA V Legacy** add-on vehicle packs. Drop a `.zip`, `.rar`, `.7z` or a bare `dlc.rpf` onto the executable and the car shows up in **Add-On Vehicle Spawner** in game no manual `dlclist.xml` editing, no GUI.
 
 Built on [CodeWalker.Core](https://github.com/dexyfex/CodeWalker) for RPF read/write.
 
